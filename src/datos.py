@@ -38,14 +38,28 @@ def leer_rgb(ruta):
     return cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
 
 
+import re
+
+
 def etiqueta_desde_carpeta(nombre):
-    """0 = sana, 1 = infectada. AJUSTAR tras ver las carpetas reales."""
-    return 0 if "healthy" in nombre.lower() else 1
+    """0 = sana (healthy), 1 = infectada (diseased)."""
+    n = nombre.lower()
+    if "diseased" in n:
+        return 1
+    if "healthy" in n:
+        return 0
+    raise ValueError(f"Carpeta sin 'healthy' ni 'diseased': {nombre}")
+
+
+def especie_desde_carpeta(nombre):
+    """'Mango diseased (P0b)' -> 'Mango'."""
+    return re.split(r"\s+(?:diseased|healthy)", nombre, flags=re.I)[0].strip()
 
 
 def anadir_etiquetas(indice):
     indice = indice.copy()
     indice["etiqueta"] = indice["carpeta"].map(etiqueta_desde_carpeta)
+    indice["especie"] = indice["carpeta"].map(especie_desde_carpeta)
     return indice
 # Preprocesar
 # Caché
