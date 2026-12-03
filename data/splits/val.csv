@@ -1,0 +1,642 @@
+ruta,etiqueta,especie,hash
+train\Alstonia Scholaris healthy (P2b)\0003_0149.JPG,0,Alstonia Scholaris,529162db428331281a9a5cb977427586
+train\Pomegranate healthy (P9a)\0009_0055.JPG,0,Pomegranate,568734b9093fed4d2082bfe88a64e6bd
+train\Jatropha healthy (P6a)\0006_0055.JPG,0,Jatropha,556648bbb9f7b1309de2f0c11ab0ad6c
+train\Chinar diseased (P11b)\0022_0016.JPG,1,Chinar,fc32f24b936a6aaf859d6fc648f9359e
+train\Gauva healthy (P3a)\0004_0168.JPG,0,Gauva,698ac0b71c4f86f721891b9e7a2edd6e
+train\Mango diseased (P0b)\0012_0104.JPG,1,Mango,53e0e4147acb88fbad111d2fb310f382
+train\Pongamia Pinnata diseased (P7b)\0019_0219.JPG,1,Pongamia Pinnata,95623185dc57b93e9f185ce82333ddfd
+train\Pongamia Pinnata diseased (P7b)\0019_0130.JPG,1,Pongamia Pinnata,fa5a27652296be3d9acaf47cb6d3a1f8
+train\Jamun healthy (P5a)\0005_0269.JPG,0,Jamun,d1ddd657e4e36de92703cce59e6521d1
+train\Pomegranate healthy (P9a)\0009_0195.JPG,0,Pomegranate,05dc5d7b6a67af519900532a619348af
+train\Bael diseased (P4b)\0016_0023.JPG,1,Bael,00bde1bf8e7e1ee804e89792b6340541
+train\Lemon healthy (P10a)\0010_0045.JPG,0,Lemon,b7cec1ce00f361172080e742b4bd51d9
+train\Jatropha healthy (P6a)\0006_0037.JPG,0,Jatropha,be8e353d6b0f3a537767333b2dbc4ad8
+train\Jamun healthy (P5a)\0005_0057.JPG,0,Jamun,bbb70b0dd4c460f5e810e21d7ce26c7f
+train\Lemon healthy (P10a)\0010_0138.JPG,0,Lemon,29d0f927d719bd4542fa0aec41f5cca0
+train\Pomegranate diseased (P9b)\0020_0033.JPG,1,Pomegranate,0fc060d5db25b61dfbe40e68b17b7668
+train\Pongamia Pinnata diseased (P7b)\0019_0104.JPG,1,Pongamia Pinnata,ddfba01d629c454895ddc5623b6c26ac
+train\Chinar diseased (P11b)\0022_0108.JPG,1,Chinar,32a7e0dd9188e8e49cb8b95555ed3126
+train\Jamun diseased (P5b)\0017_0227.JPG,1,Jamun,7b7df55905348005a26a98cb6a8c70ed
+train\Jamun diseased (P5b)\0017_0290.JPG,1,Jamun,82d89c7b34127400c08a3759504a913e
+train\Pongamia Pinnata diseased (P7b)\0019_0055.JPG,1,Pongamia Pinnata,38a6705366f79262225f67b71354e977
+train\Jamun diseased (P5b)\0017_0125.JPG,1,Jamun,050b035a0f8bf9a28c0f82b3c1439803
+train\Mango diseased (P0b)\0012_0197.JPG,1,Mango,48ced8d2154deb614f3c698b0fc91083
+train\Pomegranate healthy (P9a)\0009_0200.JPG,0,Pomegranate,ea1c47e610c563853700926103918f6e
+train\Jamun diseased (P5b)\0017_0248.JPG,1,Jamun,68cd77d16b7f10b063d2edadf8d7abea
+train\Arjun healthy (P1b)\0002_0186.JPG,0,Arjun,eb9c0eb91b5c1ba46447e4790afd1da7
+train\Pongamia Pinnata healthy (P7a)\0007_0140.JPG,0,Pongamia Pinnata,c0e7b71e9d53747f411bef14ad6b6684
+train\Pomegranate healthy (P9a)\0009_0246.JPG,0,Pomegranate,30b1340f5b42e78d6fc250f714d74a7a
+train\Lemon diseased (P10b)\0021_0048.JPG,1,Lemon,a77c8d990eae65ed3ff8fc7602b13088
+train\Pomegranate diseased (P9b)\0020_0240.JPG,1,Pomegranate,b1e4230b1510d9e5b1824f42d83b91f3
+train\Pongamia Pinnata healthy (P7a)\0007_0185.JPG,0,Pongamia Pinnata,ad654c2347dd710fdaf6eefe62a636a0
+train\Jatropha healthy (P6a)\0006_0075.JPG,0,Jatropha,1a9ae8345a683e57c20592bd660e35df
+train\Pomegranate diseased (P9b)\0020_0230.JPG,1,Pomegranate,b27493daa7dd2bb9699938623dd4b3f9
+train\Pongamia Pinnata healthy (P7a)\0007_0329.JPG,0,Pongamia Pinnata,54b1583331e49b47ca1b556c7cecd814
+train\Jatropha diseased (P6b)\0018_0104.JPG,1,Jatropha,7674f0c8c65d573e19b1e9a8cff95cd3
+train\Pongamia Pinnata diseased (P7b)\0019_0215.JPG,1,Pongamia Pinnata,a978b26428814beb36b39c6f971e4bef
+train\Pomegranate diseased (P9b)\0020_0072.JPG,1,Pomegranate,d62f1f803f028f6de6110c35901f4faf
+train\Lemon healthy (P10a)\0010_0133.JPG,0,Lemon,6f07ae5c07bc12b660e46a514499bcbc
+train\Gauva diseased (P3b)\0015_0132.JPG,1,Gauva,7a41a61c3aedce8b817faa1e6abbc0ec
+train\Mango diseased (P0b)\0012_0021.JPG,1,Mango,d308768d150c4d7dd97f4e8631d99376
+train\Basil healthy (P8)\0008_0084.JPG,0,Basil,455583041f4d13cc0bc33ebcbd126b83
+train\Pongamia Pinnata healthy (P7a)\0007_0210.JPG,0,Pongamia Pinnata,1e4b494a389c419724963664852c8df4
+train\Basil healthy (P8)\0008_0016.JPG,0,Basil,2b35fb28e548fa808ebb2685f5449225
+train\Basil healthy (P8)\0008_0063.JPG,0,Basil,0605be7914715530b5b529412e7d9ce4
+train\Bael diseased (P4b)\0016_0104.JPG,1,Bael,bcefc9da217aa2f48bd1d0640522524a
+train\Gauva diseased (P3b)\0015_0093.JPG,1,Gauva,4ec0d0419d772d40705e549dde443524
+train\Pongamia Pinnata healthy (P7a)\0007_0289.JPG,0,Pongamia Pinnata,44bb19b476fe26ec8063869d03090354
+train\Basil healthy (P8)\0008_0041.JPG,0,Basil,c335d18324423f625a3ee2bb1b6dfbc9
+train\Jamun healthy (P5a)\0005_0277.JPG,0,Jamun,3e6efb2f1a2b0a8117d06e44def154f1
+train\Gauva diseased (P3b)\0015_0094.JPG,1,Gauva,c798708c7dd0b4826484df19a14f969a
+train\Lemon healthy (P10a)\0010_0072.JPG,0,Lemon,d8cd7456bb19fd87de01354cd9548eb1
+train\Jamun diseased (P5b)\0017_0234.JPG,1,Jamun,06ba951aba1853bfc393d776f7bf32c0
+train\Chinar healthy (P11a)\0011_0093.JPG,0,Chinar,1c0bad06fda44b78852475295dcfad6d
+train\Arjun diseased (P1a)\0013_0181.JPG,1,Arjun,89592ea4cb3843bd700675166c8a2ba7
+train\Chinar healthy (P11a)\0011_0041.JPG,0,Chinar,0e03710fd4030de980f51ffa5195f183
+train\Chinar healthy (P11a)\0011_0050.JPG,0,Chinar,7ab58d8d4962316f3d2fd57335056663
+train\Jamun diseased (P5b)\0017_0064.JPG,1,Jamun,5d3275e8c311fedd3def23bae6a27b8c
+train\Alstonia Scholaris diseased (P2a)\0014_0243.JPG,1,Alstonia Scholaris,a6f59723d4ce1517230b6fb61e3df37e
+train\Mango healthy (P0a)\0001_0107.JPG,0,Mango,6a1e9de38352a6faf26be5e9f47c9b44
+train\Gauva healthy (P3a)\0004_0077.JPG,0,Gauva,2bc8e842ee8182269712eba09c2589c2
+train\Alstonia Scholaris healthy (P2b)\0003_0051.JPG,0,Alstonia Scholaris,61fefab59648b22a079fb88893204289
+train\Arjun diseased (P1a)\0013_0164.JPG,1,Arjun,3682aa3b6875b93e4776bfc5d9a9c217
+train\Arjun healthy (P1b)\0002_0101.JPG,0,Arjun,e44c924ad3d2e633e6456dd95a5baeef
+train\Alstonia Scholaris diseased (P2a)\0014_0098.JPG,1,Alstonia Scholaris,6ff51105968a16e70a91cd115c3c8181
+train\Pongamia Pinnata healthy (P7a)\0007_0245.JPG,0,Pongamia Pinnata,56ac388075e9511ed0c3b3056ad65212
+train\Pongamia Pinnata diseased (P7b)\0019_0092.JPG,1,Pongamia Pinnata,7aabbe9ba7cf86e12184a37c38aa38db
+train\Pomegranate healthy (P9a)\0009_0282.JPG,0,Pomegranate,f13c12cd407fed47b668274bc8a00e3c
+train\Gauva diseased (P3b)\0015_0017.JPG,1,Gauva,a124966fb5b375711b6af308153dcd89
+train\Gauva healthy (P3a)\0004_0257.JPG,0,Gauva,e5620cb64f492c3d28e26c11b2facdab
+train\Mango diseased (P0b)\0012_0110.JPG,1,Mango,570bf53eb881de80fa33aabeef2ffc45
+train\Jamun diseased (P5b)\0017_0113.JPG,1,Jamun,8c4f0736bbf30499363e4b2fde663f6f
+train\Pongamia Pinnata healthy (P7a)\0007_0187.JPG,0,Pongamia Pinnata,635aee62b710d204d1b1582170241e9b
+train\Pomegranate healthy (P9a)\0009_0286.JPG,0,Pomegranate,7c608f82f50735daab66af07f225eb69
+train\Arjun diseased (P1a)\0013_0229.JPG,1,Arjun,8c66b03f64032ac7a364d89b0aee072b
+train\Pongamia Pinnata healthy (P7a)\0007_0136.JPG,0,Pongamia Pinnata,6f0495a0cc6b7183d01b9b99058f8a09
+train\Jamun diseased (P5b)\0017_0124.JPG,1,Jamun,61c078b8b5a4bd68be379e9dd8a83ec6
+train\Gauva healthy (P3a)\0004_0124.JPG,0,Gauva,93d3e39722143230797bc2c14aebbaef
+train\Jamun healthy (P5a)\0005_0146.JPG,0,Jamun,18d84c042425995fd21dfb63b38fbdc1
+train\Mango diseased (P0b)\0012_0181.JPG,1,Mango,c1414892a45de3e0b9ecb3111e32f5c4
+train\Mango healthy (P0a)\0001_0129.JPG,0,Mango,fb15ac4c3915045568158edb70dac6f6
+train\Pongamia Pinnata diseased (P7b)\0019_0116.JPG,1,Pongamia Pinnata,a62f794dab70a77b6ebcbcbe9362ebd2
+train\Chinar healthy (P11a)\0011_0087.JPG,0,Chinar,385545f6cfc215a94b43f1e8bc64d54a
+train\Jamun diseased (P5b)\0017_0296.JPG,1,Jamun,afd380b2f7e0dfa9c28301cd6b1ac6c8
+train\Mango diseased (P0b)\0012_0184.JPG,1,Mango,d5912c198be9a58ba8796d7b572da431
+train\Pongamia Pinnata diseased (P7b)\0019_0225.JPG,1,Pongamia Pinnata,de33973c72ba05fe61c25b6c96f12372
+train\Pomegranate healthy (P9a)\0009_0255.JPG,0,Pomegranate,adae4f3eee37411b735bdde9a469d81f
+train\Pongamia Pinnata diseased (P7b)\0019_0244.JPG,1,Pongamia Pinnata,34e9cdd5e0cd2487d0bb9c1f1df5abbe
+train\Pomegranate diseased (P9b)\0020_0260.JPG,1,Pomegranate,a6ce1ea495f15e9ca7cf16edab3f13fe
+train\Alstonia Scholaris diseased (P2a)\0014_0088.JPG,1,Alstonia Scholaris,bf327f37b911acf8da6ecc9e5c637262
+train\Gauva healthy (P3a)\0004_0273.JPG,0,Gauva,5236141f1e2d35743bf49a5330dab0c5
+train\Jatropha healthy (P6a)\0006_0127.JPG,0,Jatropha,fc0e82652ffe996a6d64696521dc6eeb
+train\Pongamia Pinnata healthy (P7a)\0007_0327.JPG,0,Pongamia Pinnata,09da3d4afaf3169a0ab02c6fe560cba7
+train\Arjun diseased (P1a)\0013_0108.JPG,1,Arjun,8708cc2dfbaf4d1b750e9eac6deefbb3
+train\Jatropha healthy (P6a)\0006_0012.JPG,0,Jatropha,062e9d52d9c06a326c258bc161dbedff
+train\Arjun diseased (P1a)\0013_0069.JPG,1,Arjun,519f11b2684fe45eb105531fd6539f30
+train\Arjun diseased (P1a)\0013_0072.JPG,1,Arjun,b5cae4f237473b290c77702bef72535d
+train\Alstonia Scholaris healthy (P2b)\0003_0133.JPG,0,Alstonia Scholaris,c2596e642fb21f0a6d90291780fe8628
+train\Arjun diseased (P1a)\0013_0060.JPG,1,Arjun,36a68ffa3759f9ba6af9b9a20315a5f5
+train\Pomegranate healthy (P9a)\0009_0260.JPG,0,Pomegranate,d82d1a3e2f61f27e4ccff7819105f7da
+train\Gauva diseased (P3b)\0015_0091.JPG,1,Gauva,bda4ee03b25818b3fffe5efc3db8d4e8
+train\Arjun healthy (P1b)\0002_0083.JPG,0,Arjun,4ac6765eea8338acefe8afbeab46a282
+train\Jamun diseased (P5b)\0017_0334.JPG,1,Jamun,e4331c91b420e91b87a1d9ab4eb062ef
+train\Alstonia Scholaris diseased (P2a)\0014_0068.JPG,1,Alstonia Scholaris,6414a6d32611b6ecb29aa2b4afabed37
+train\Basil healthy (P8)\0008_0059.JPG,0,Basil,107680e74ed5a573858519ccd8941bc3
+train\Basil healthy (P8)\0008_0131.JPG,0,Basil,da70390fd6620ee7fc3ff11404549199
+train\Lemon healthy (P10a)\0010_0063.JPG,0,Lemon,649df38e10a06255aafac3ea7b100f12
+train\Pomegranate diseased (P9b)\0020_0261.JPG,1,Pomegranate,3ad4febd8291028d30523ecbfdf7b52e
+train\Arjun diseased (P1a)\0013_0059.JPG,1,Arjun,eb1302a8fcce4968e1c6a43c3553c14e
+train\Jatropha healthy (P6a)\0006_0089.JPG,0,Jatropha,649e5eb5eed0dbac26f6b970fb0e7b7c
+train\Alstonia Scholaris healthy (P2b)\0003_0027.JPG,0,Alstonia Scholaris,8b492bcc7f76f557c0b7bd6de391c77b
+train\Alstonia Scholaris diseased (P2a)\0014_0231.JPG,1,Alstonia Scholaris,80bcbb54d5072fc6ba1a7bbd0685e37f
+train\Pongamia Pinnata diseased (P7b)\0019_0056.JPG,1,Pongamia Pinnata,0340816661f47f512f44f85f102775d9
+train\Gauva diseased (P3b)\0015_0140.JPG,1,Gauva,c9add5e514b29654b7f234eb1f6a64d5
+train\Gauva healthy (P3a)\0004_0151.JPG,0,Gauva,ed2e8df988e7490ee1c2aa40ccd0e6f9
+train\Gauva diseased (P3b)\0015_0116.JPG,1,Gauva,33cf6a57cbf0af8beadcba93480a7e8e
+train\Mango diseased (P0b)\0012_0217.JPG,1,Mango,a71818c646b81bbdc1c4bc6dba7d83de
+train\Alstonia Scholaris healthy (P2b)\0003_0150.JPG,0,Alstonia Scholaris,3281879f2d0b0cd9ebd7ee2d5d46cf1d
+train\Pomegranate diseased (P9b)\0020_0082.JPG,1,Pomegranate,8ab827b655e17c7e2503e01356f99921
+train\Jatropha healthy (P6a)\0006_0073.JPG,0,Jatropha,798da82475bfbf4a8f5d7d2c163b81d2
+train\Pomegranate diseased (P9b)\0020_0081.JPG,1,Pomegranate,eb9fb6302c2cac33c17f43eee7242f33
+train\Gauva healthy (P3a)\0004_0015.JPG,0,Gauva,519326bfbae21d3338d6246866d71c47
+train\Jamun healthy (P5a)\0005_0059.JPG,0,Jamun,3fee2eb8709992c34612ff9294b59b4c
+train\Gauva healthy (P3a)\0004_0206.JPG,0,Gauva,04dc97fdb9e69e707021e6eeedcd820e
+train\Jamun healthy (P5a)\0005_0240.JPG,0,Jamun,47d9e27ca00c99c25e0c3fe94f26f42f
+train\Alstonia Scholaris healthy (P2b)\0003_0100.JPG,0,Alstonia Scholaris,ac53bd842a2c90336db6e5878a0bcfe4
+train\Gauva healthy (P3a)\0004_0106.JPG,0,Gauva,7a31dc8d8bd1a8e9457166c1a15f4a5c
+train\Pongamia Pinnata healthy (P7a)\0007_0305.JPG,0,Pongamia Pinnata,c021dbb3767194a063a0ca443f9955ec
+train\Arjun healthy (P1b)\0002_0162.JPG,0,Arjun,d01fa71b35bfef69fcfd3fc927f37fe9
+train\Pongamia Pinnata healthy (P7a)\0007_0316.JPG,0,Pongamia Pinnata,b36b504185a51b4ff58d18eb6a32e452
+train\Pomegranate healthy (P9a)\0009_0266.JPG,0,Pomegranate,891cbd37bf5b1e2e47bbf25be4ad4717
+train\Pomegranate healthy (P9a)\0009_0024.JPG,0,Pomegranate,ac44307225c91e1db64aed678c41acae
+train\Mango diseased (P0b)\0012_0253.JPG,1,Mango,afc7156c1f5a6f29dc5c0de33a85584d
+train\Gauva healthy (P3a)\0004_0113.JPG,0,Gauva,d5cf5b7368d3b62178ec89452524591c
+train\Pomegranate diseased (P9b)\0020_0206.JPG,1,Pomegranate,a7c02b3b03be28649f60a5269fa906b4
+train\Pongamia Pinnata healthy (P7a)\0007_0133.JPG,0,Pongamia Pinnata,55c301b9d78fcebcb6faeb71bf11cc0f
+train\Alstonia Scholaris diseased (P2a)\0014_0136.JPG,1,Alstonia Scholaris,a1768b45a10a9fc03e159cad44763e70
+train\Mango diseased (P0b)\0012_0047.JPG,1,Mango,f7c6bb57f1d9e71e0c39f3248248ad37
+train\Pomegranate healthy (P9a)\0009_0030.JPG,0,Pomegranate,365c15f36eca60845e6626f7303662ba
+train\Bael diseased (P4b)\0016_0053.JPG,1,Bael,95a17d49727519217256aba36176c255
+train\Gauva diseased (P3b)\0015_0119.JPG,1,Gauva,a6faba6c0f85967a9caeeb80dcf944f0
+train\Alstonia Scholaris diseased (P2a)\0014_0148.JPG,1,Alstonia Scholaris,bb7a1cc7d24a0b1b9764bd9ad1f7837d
+train\Pongamia Pinnata diseased (P7b)\0019_0213.JPG,1,Pongamia Pinnata,bd080b148518ac719bccd1add6b61ccb
+train\Arjun healthy (P1b)\0002_0170.JPG,0,Arjun,f5fb8201bae6b5de610a9afb7d30c103
+train\Arjun healthy (P1b)\0002_0172.JPG,0,Arjun,3e99fb73d0efa1d8e210ac7b6da150ca
+train\Basil healthy (P8)\0008_0043.JPG,0,Basil,f77db37461cb817049c2b751b7540097
+train\Pongamia Pinnata diseased (P7b)\0019_0085.JPG,1,Pongamia Pinnata,b3036ba28299dcb26b9f40304e109dff
+train\Pomegranate healthy (P9a)\0009_0108.JPG,0,Pomegranate,112af6058b7fdc57d9052fc7064966df
+train\Pomegranate healthy (P9a)\0009_0167.JPG,0,Pomegranate,61dd6f1cc32edb026d878ffb33a95e95
+train\Jamun healthy (P5a)\0005_0119.JPG,0,Jamun,3bff74b98827e1d81da0dbbc1e7e81d0
+train\Gauva diseased (P3b)\0015_0106.JPG,1,Gauva,b82fa28513486c533ea870689a395ca3
+train\Jamun diseased (P5b)\0017_0029.JPG,1,Jamun,c2e0b7992488eda604317c2f3c88b052
+train\Pongamia Pinnata healthy (P7a)\0007_0058.JPG,0,Pongamia Pinnata,08e409fc53ec69197f6ee016307ae254
+train\Arjun healthy (P1b)\0002_0173.JPG,0,Arjun,ae983c3043f0345a601c0a5c9e609e6d
+train\Alstonia Scholaris diseased (P2a)\0014_0099.JPG,1,Alstonia Scholaris,ce62288f36a133ee32238891efc428b2
+train\Jatropha healthy (P6a)\0006_0125.JPG,0,Jatropha,f2bb561119b4024066d97324b94623e5
+train\Chinar healthy (P11a)\0011_0020.JPG,0,Chinar,b03dcc7087027691c5c9e5c0f41daeb6
+train\Jamun healthy (P5a)\0005_0020.JPG,0,Jamun,d2471d3982af1007f28275159a351f9f
+train\Lemon healthy (P10a)\0010_0037.JPG,0,Lemon,e539f37674d1c777cdaff7033b8d2c40
+train\Arjun healthy (P1b)\0002_0211.JPG,0,Arjun,0f1c7ec6a78f85127c9724a2b0b45ab6
+train\Jatropha healthy (P6a)\0006_0053.JPG,0,Jatropha,ea3a4a89f51d872f99eaec1867b01863
+train\Jamun diseased (P5b)\0017_0245.JPG,1,Jamun,704a767600352686e52af0bf2660ca3e
+train\Pomegranate healthy (P9a)\0009_0158.JPG,0,Pomegranate,d223ee6b1ed94d6c3eda48b5851ffb01
+train\Pongamia Pinnata healthy (P7a)\0007_0119.JPG,0,Pongamia Pinnata,3cb6554e1b9b9d2350b796a6c79935d6
+train\Chinar diseased (P11b)\0022_0118.JPG,1,Chinar,a8fc6886b6defd1a3a4dd459025e2efb
+train\Pomegranate diseased (P9b)\0020_0208.JPG,1,Pomegranate,40094ce2516447c518aeb08788db54ed
+train\Mango healthy (P0a)\0001_0114.JPG,0,Mango,b27197e6cabe5c10268fc57312dfdfe9
+train\Jamun healthy (P5a)\0005_0117.JPG,0,Jamun,91444fca91212ca4aed409498501b9f6
+train\Arjun diseased (P1a)\0013_0143.JPG,1,Arjun,1842b09f7dc216f4667b4ea0161d406e
+train\Lemon healthy (P10a)\0010_0110.JPG,0,Lemon,b72b346cf2a135f1278ac8263a30caf3
+train\Pomegranate diseased (P9b)\0020_0100.JPG,1,Pomegranate,4ad6f39b1ca36d7888356e340d5a08bf
+train\Alstonia Scholaris diseased (P2a)\0014_0169.JPG,1,Alstonia Scholaris,cd3f21c2268e5fcc1d561de59091dbd7
+train\Alstonia Scholaris diseased (P2a)\0014_0011.JPG,1,Alstonia Scholaris,7198eb30c539c3a743ce3f8a0589d9ec
+train\Pomegranate healthy (P9a)\0009_0076.JPG,0,Pomegranate,fb9b8d080b96dc4ce9ff94e0360fe2ec
+train\Alstonia Scholaris diseased (P2a)\0014_0035.JPG,1,Alstonia Scholaris,470cd759ea85f04382600cd98a0dfbfe
+train\Gauva diseased (P3b)\0015_0050.JPG,1,Gauva,e2009371546cc9fc83cc2ea07c90d335
+train\Arjun healthy (P1b)\0002_0096.JPG,0,Arjun,4583c7d7c23b715905284ed9910850d6
+train\Pomegranate diseased (P9b)\0020_0159.JPG,1,Pomegranate,bc57222ea7cd1aff8e688c32ca5e3ad0
+train\Mango diseased (P0b)\0012_0035.JPG,1,Mango,15b951eda25fddfaaa4a364561e9840c
+train\Gauva healthy (P3a)\0004_0200.JPG,0,Gauva,9898666cab66226cbef5e570d5f8d87e
+train\Jatropha diseased (P6b)\0018_0013.JPG,1,Jatropha,7a5f40cd14b16be26044b38c0c82ba63
+train\Mango healthy (P0a)\0001_0048.JPG,0,Mango,ff94852997f315aaa8302047aab4988a
+train\Pongamia Pinnata diseased (P7b)\0019_0189.JPG,1,Pongamia Pinnata,591bfb95970287c8f6f47de270806050
+train\Gauva healthy (P3a)\0004_0262.JPG,0,Gauva,a5132c3ac7a8d4d26b8ad770d387847d
+train\Mango diseased (P0b)\0012_0029.JPG,1,Mango,992dc0bfad4fb5bb12b5f0e5f4cb4aff
+train\Jatropha healthy (P6a)\0006_0058.JPG,0,Jatropha,403e5975573aeca44d727d93726899c0
+train\Jamun healthy (P5a)\0005_0021.JPG,0,Jamun,ab795fe2df35ab142765a2180f68002d
+train\Jamun healthy (P5a)\0005_0194.JPG,0,Jamun,d8b35d80bc3674e3024931ebe6f0b7af
+train\Gauva healthy (P3a)\0004_0203.JPG,0,Gauva,0c83089c7bb262357aa5f0d1a758db38
+train\Gauva diseased (P3b)\0015_0022.JPG,1,Gauva,d253e6c72ae1e145f1e0180ec30ad8d2
+train\Pongamia Pinnata diseased (P7b)\0019_0212.JPG,1,Pongamia Pinnata,e64187bccd002f9d196d32643698d6f1
+train\Mango healthy (P0a)\0001_0082.JPG,0,Mango,482876bd9974fe4b3301872e9ac055e4
+train\Jatropha diseased (P6b)\0018_0059.JPG,1,Jatropha,fe51bf6c2a102dfa639b436d9b39b413
+train\Alstonia Scholaris diseased (P2a)\0014_0063.JPG,1,Alstonia Scholaris,ec40d2569a73674dc98813c0e7196e61
+train\Pongamia Pinnata healthy (P7a)\0007_0093.JPG,0,Pongamia Pinnata,7096552e6b7a807072ad1017ede8ec81
+train\Jamun diseased (P5b)\0017_0300.JPG,1,Jamun,7a33a53ed22955bff399a02101925a8e
+train\Jatropha diseased (P6b)\0018_0090.JPG,1,Jatropha,0833fc6043cfaaaad0c7712ef4f2577f
+train\Mango diseased (P0b)\0012_0150.JPG,1,Mango,d5aee484433e2c59fbbe47ddde679372
+train\Jamun healthy (P5a)\0005_0115.JPG,0,Jamun,7442abc8b5ea6965d1945f52a20d83b1
+train\Lemon healthy (P10a)\0010_0114.JPG,0,Lemon,b7c921dafd74fc7c34354793ebfa4810
+train\Alstonia Scholaris healthy (P2b)\0003_0075.JPG,0,Alstonia Scholaris,e20612ac66998e7015d3da0faa8492b1
+train\Chinar healthy (P11a)\0011_0068.JPG,0,Chinar,5d24606be6b8528cd143c100552fcac4
+train\Alstonia Scholaris diseased (P2a)\0014_0064.JPG,1,Alstonia Scholaris,69d188f99502512ecaea47c4b453c1b7
+train\Pomegranate healthy (P9a)\0009_0080.JPG,0,Pomegranate,409af06874e361f44dc9baf9405adeaa
+train\Arjun healthy (P1b)\0002_0013.JPG,0,Arjun,0c053bc39e0370265577da247d676088
+train\Pongamia Pinnata diseased (P7b)\0019_0050.JPG,1,Pongamia Pinnata,7554ca4c8bc9e2fbda5a963751e7c120
+train\Pongamia Pinnata healthy (P7a)\0007_0304.JPG,0,Pongamia Pinnata,4952ff4ce3121747f5264cbae3b63b90
+train\Pomegranate healthy (P9a)\0009_0133.JPG,0,Pomegranate,0c8d86d332e8adbc83bcfb0837bb4ad9
+train\Pongamia Pinnata diseased (P7b)\0019_0123.JPG,1,Pongamia Pinnata,922cc0c5a982ef4a724519212c962d71
+train\Alstonia Scholaris diseased (P2a)\0014_0096.JPG,1,Alstonia Scholaris,2c4d36e9d4062c4d0a27cd9a92586663
+train\Lemon healthy (P10a)\0010_0022.JPG,0,Lemon,58683674ca9fa29e17b75f3bd8008e39
+train\Pongamia Pinnata healthy (P7a)\0007_0190.JPG,0,Pongamia Pinnata,1ccb0b37924a756d11baf72cfe0f7c26
+train\Pomegranate diseased (P9b)\0020_0156.JPG,1,Pomegranate,38e94d13e816a16ebb5285de607fefa4
+train\Jamun healthy (P5a)\0005_0062.JPG,0,Jamun,ba9a8483a6d4b7510ae6d44426b7e24c
+train\Jamun healthy (P5a)\0005_0041.JPG,0,Jamun,5904176f9c7adb45710dea8c55ad602b
+train\Arjun diseased (P1a)\0013_0134.JPG,1,Arjun,291e1ba735143e95df6cb85e42ca41ea
+train\Bael diseased (P4b)\0016_0092.JPG,1,Bael,2b66d6fc38218d4891d0a5c21b7fb982
+train\Alstonia Scholaris healthy (P2b)\0003_0119.JPG,0,Alstonia Scholaris,18038f701981875ee6aea0b40fb7673d
+train\Jatropha healthy (P6a)\0006_0107.JPG,0,Jatropha,9161e708d0dbfbe71464e95d1a9ceb67
+train\Mango healthy (P0a)\0001_0128.JPG,0,Mango,cd821b1a8000e372780934a268c012a6
+train\Jamun healthy (P5a)\0005_0177.JPG,0,Jamun,2cbba87d57ec6db42a19e3089d855e4c
+train\Pongamia Pinnata healthy (P7a)\0007_0293.JPG,0,Pongamia Pinnata,65a843ffd16777fa16944ba03f710fa1
+train\Pongamia Pinnata healthy (P7a)\0007_0052.JPG,0,Pongamia Pinnata,953cb6d69a90dc5c0990e10178c6491c
+train\Pomegranate healthy (P9a)\0009_0084.JPG,0,Pomegranate,e4182b119913f0e1960a666e310e2355
+train\Jamun diseased (P5b)\0017_0333.JPG,1,Jamun,2b48e3c62cb68ef700a8b78321e4dbe4
+train\Jamun healthy (P5a)\0005_0195.JPG,0,Jamun,0ca2ba47eff4d8d22994ad247a224a65
+train\Pomegranate diseased (P9b)\0020_0146.JPG,1,Pomegranate,19a29e94571a9ee7976b64fce2565f37
+train\Bael diseased (P4b)\0016_0040.JPG,1,Bael,1df4832215e20ace62881d1e5d710825
+train\Pomegranate healthy (P9a)\0009_0138.JPG,0,Pomegranate,7d2299d4175faeaa59e140fa004285a0
+train\Gauva diseased (P3b)\0015_0062.JPG,1,Gauva,90379bbdfaccc21e46f34d1bc0245918
+train\Pongamia Pinnata healthy (P7a)\0007_0232.JPG,0,Pongamia Pinnata,b9f6e12bf55ee3fb5114997168b93256
+train\Pomegranate diseased (P9b)\0020_0267.JPG,1,Pomegranate,829bada72ea48bbb287e254ce75fa669
+train\Lemon healthy (P10a)\0010_0153.JPG,0,Lemon,deaeb56674cf83125eefc22047710926
+train\Pongamia Pinnata healthy (P7a)\0007_0296.JPG,0,Pongamia Pinnata,30436179c2d946bd7b08016de72e8066
+train\Pomegranate diseased (P9b)\0020_0182.JPG,1,Pomegranate,bcb7b9f496ee44b15720c91cdbbab4c7
+train\Gauva healthy (P3a)\0004_0058.JPG,0,Gauva,dbe44e9274a0daa05cf751b24e5bceb4
+train\Mango healthy (P0a)\0001_0151.JPG,0,Mango,327bfef59328c85621ce0aace581df97
+train\Mango diseased (P0b)\0012_0260.JPG,1,Mango,39343bba27fde248df1457bd939a9592
+train\Jamun diseased (P5b)\0017_0256.JPG,1,Jamun,1ed74de71dd137aeb5f980fe14744856
+train\Gauva healthy (P3a)\0004_0269.JPG,0,Gauva,5131f494788d82c3e56798e9cd36c357
+train\Arjun healthy (P1b)\0002_0158.JPG,0,Arjun,80b37bcca8e45513af16158e4abe5f8f
+train\Jatropha healthy (P6a)\0006_0122.JPG,0,Jatropha,9b904a1e3e69d690bfef428ecac9ab02
+train\Jamun diseased (P5b)\0017_0331.JPG,1,Jamun,03178b54d0d8d3a4357ea93d96f94210
+train\Bael diseased (P4b)\0016_0068.JPG,1,Bael,3395e8a748a789e96934722ea3805142
+train\Pongamia Pinnata diseased (P7b)\0019_0134.JPG,1,Pongamia Pinnata,87039aa52f47c563acbd35831468e7d8
+train\Alstonia Scholaris healthy (P2b)\0003_0091.JPG,0,Alstonia Scholaris,316630bb637028d1e59fa509deca8710
+train\Pomegranate healthy (P9a)\0009_0277.JPG,0,Pomegranate,4161fc0596d5103c2b08a9c64fb07a51
+train\Pongamia Pinnata diseased (P7b)\0019_0241.JPG,1,Pongamia Pinnata,2c6af426615b002291fd9274bfe206c7
+train\Pomegranate diseased (P9b)\0020_0064.JPG,1,Pomegranate,1da3b75632bb4270be015839215487f9
+train\Pomegranate healthy (P9a)\0009_0190.JPG,0,Pomegranate,88f88fd0e4af0d7d1653822f239e4880
+train\Mango healthy (P0a)\0001_0140.JPG,0,Mango,45f3bcfce299281362f965c34792a282
+train\Chinar diseased (P11b)\0022_0109.JPG,1,Chinar,a02bee3eaf5996ce534f6e2b973f967e
+train\Gauva healthy (P3a)\0004_0094.JPG,0,Gauva,fef9da0279518736b31d059dc78c0ec7
+train\Jamun diseased (P5b)\0017_0110.JPG,1,Jamun,28265ee31fdfebcfd3d07a59c36322a9
+train\Mango diseased (P0b)\0012_0125.JPG,1,Mango,25bf90f99c82273139bc6081440c8288
+train\Pongamia Pinnata healthy (P7a)\0007_0285.JPG,0,Pongamia Pinnata,9783e3bb2bc145036d198768317504c8
+train\Pomegranate healthy (P9a)\0009_0252.JPG,0,Pomegranate,171a4f75016b0eb7559ec1fe0b312a69
+train\Pongamia Pinnata diseased (P7b)\0019_0157.JPG,1,Pongamia Pinnata,b2f1ae0702d8296853ccd25e2598e569
+train\Alstonia Scholaris diseased (P2a)\0014_0183.JPG,1,Alstonia Scholaris,947315700131eec8ea65b6a20aef84c6
+train\Jamun diseased (P5b)\0017_0319.JPG,1,Jamun,f62b812b8e817c8f99b24c00182deaee
+train\Jamun healthy (P5a)\0005_0107.JPG,0,Jamun,7a136b1123cabe4f09e58276dbd95d95
+train\Jamun diseased (P5b)\0017_0345.JPG,1,Jamun,53f4142cb4c4512ff825208451785a22
+train\Jatropha diseased (P6b)\0018_0094.JPG,1,Jatropha,9b85ed663ab850b31e1e6ed1585cab09
+train\Mango healthy (P0a)\0001_0095.JPG,0,Mango,9feadea1e4510cbfc3e34a096ba1999a
+train\Arjun diseased (P1a)\0013_0175.JPG,1,Arjun,6fea9e5e0245aa5031224905d90332fa
+train\Alstonia Scholaris diseased (P2a)\0014_0087.JPG,1,Alstonia Scholaris,7d36f823ab121a718090cb5f61804c46
+train\Arjun diseased (P1a)\0013_0217.JPG,1,Arjun,419c0ec9622454c058d2384f95dc07d8
+train\Jamun healthy (P5a)\0005_0066.JPG,0,Jamun,ea988e07611f2714a331d5f8754b68c3
+train\Jamun diseased (P5b)\0017_0258.JPG,1,Jamun,f5c1d77a6da71788e1cec2b673f78fef
+train\Mango diseased (P0b)\0012_0134.JPG,1,Mango,ea3ef184ac22bbb598eee069c2cc966e
+train\Mango healthy (P0a)\0001_0145.JPG,0,Mango,0fb005c0f12d0aa704ef91beef1cd458
+train\Arjun healthy (P1b)\0002_0210.JPG,0,Arjun,b40178cf42439be179b6787e4c7075fe
+train\Pongamia Pinnata healthy (P7a)\0007_0175.JPG,0,Pongamia Pinnata,f47421225486a51709dc3785abcffa90
+train\Alstonia Scholaris healthy (P2b)\0003_0147.JPG,0,Alstonia Scholaris,89121bca7cf702cc92df3b83d06c8759
+train\Lemon healthy (P10a)\0010_0070.JPG,0,Lemon,cb4debb019ea3912242c55ecb27cd387
+train\Alstonia Scholaris healthy (P2b)\0003_0052.JPG,0,Alstonia Scholaris,2b1ff72697e8ef25c6e3592d97021e6a
+train\Jamun healthy (P5a)\0005_0075.JPG,0,Jamun,9912b703b32e3beb5544158d3e9aeced
+train\Lemon healthy (P10a)\0010_0136.JPG,0,Lemon,cc329a45d9810a129bbd4097e4ab8474
+train\Basil healthy (P8)\0008_0101.JPG,0,Basil,98a7a125f42ae13e8a64d4540c57ca7d
+train\Alstonia Scholaris healthy (P2b)\0003_0029.JPG,0,Alstonia Scholaris,086c36f8de39dc3b22f52929df953756
+train\Pomegranate diseased (P9b)\0020_0265.JPG,1,Pomegranate,5afa6cc9e38a585c5f08bc8665f9b319
+train\Bael diseased (P4b)\0016_0105.JPG,1,Bael,4d0365a276d1fbb0ef4625888e889b7d
+train\Lemon diseased (P10b)\0021_0038.JPG,1,Lemon,241859a9903348e00244b64f197e8827
+train\Alstonia Scholaris diseased (P2a)\0014_0036.JPG,1,Alstonia Scholaris,b69dd9e55c9291265d0e462bca517a90
+train\Pongamia Pinnata diseased (P7b)\0019_0158.JPG,1,Pongamia Pinnata,f26c9152f2ac626932bd60d03bc885ef
+train\Jamun diseased (P5b)\0017_0243.JPG,1,Jamun,76e00337c118dc5e92917ccbfe6bafd9
+train\Jamun healthy (P5a)\0005_0073.JPG,0,Jamun,17ee5f7fb6dfc2355029da82d0a39fed
+train\Lemon healthy (P10a)\0010_0048.JPG,0,Lemon,6934cb53e0dfe73eb07e41e5afa2b2f0
+train\Alstonia Scholaris diseased (P2a)\0014_0234.JPG,1,Alstonia Scholaris,fb1b2c4f9270857042b2f6a633917a58
+train\Mango diseased (P0b)\0012_0023.JPG,1,Mango,7c5b953d0c90b7e9bf0f380f5533c1c4
+train\Alstonia Scholaris diseased (P2a)\0014_0151.JPG,1,Alstonia Scholaris,3020acb4e989e8b3c424a220b052f6f6
+train\Gauva healthy (P3a)\0004_0242.JPG,0,Gauva,06f9308f8c57a6f7101bc64850a0ab05
+train\Gauva diseased (P3b)\0015_0118.JPG,1,Gauva,691ffd3b6c2aca4370f521fbfbe4cd92
+train\Arjun diseased (P1a)\0013_0190.JPG,1,Arjun,bf181e6f5a8ec4ff69620cef2a3bb55f
+train\Pomegranate healthy (P9a)\0009_0224.JPG,0,Pomegranate,6b8f1f0196dc28da5a305daa48b4d35c
+train\Alstonia Scholaris healthy (P2b)\0003_0056.JPG,0,Alstonia Scholaris,215d05bf33eac0a4fc1b1d32471f1239
+train\Pongamia Pinnata diseased (P7b)\0019_0203.JPG,1,Pongamia Pinnata,0f963be34adffbf18aaa44e0173f5166
+train\Mango diseased (P0b)\0012_0210.JPG,1,Mango,192b6f478384dc3e2ceb6ea3927fe79a
+train\Chinar diseased (P11b)\0022_0069.JPG,1,Chinar,ce43d5c086ffc53193e08c257069812f
+train\Lemon diseased (P10b)\0021_0034.JPG,1,Lemon,36ba162180432b01da808de78a77fe24
+train\Gauva diseased (P3b)\0015_0042.JPG,1,Gauva,c6e8f4b8742ddde0677d538d9ac8e41c
+train\Jamun diseased (P5b)\0017_0053.JPG,1,Jamun,3791d8bbea2ac25b51b36fb2e1af127e
+train\Pongamia Pinnata healthy (P7a)\0007_0235.JPG,0,Pongamia Pinnata,99c6c091e7515eb0e491e0d22ff0c0dc
+train\Jamun healthy (P5a)\0005_0105.JPG,0,Jamun,3ecf59fd14c7cddf9edbd665cdd45b24
+train\Jamun diseased (P5b)\0017_0107.JPG,1,Jamun,e135a751af438e82a8bf58ebf75623af
+train\Arjun diseased (P1a)\0013_0110.JPG,1,Arjun,31cc7d370ac2c35038c39d6f85357ed2
+train\Pongamia Pinnata diseased (P7b)\0019_0108.JPG,1,Pongamia Pinnata,0f1350c3da3402e82a887aab0be160d5
+train\Jamun healthy (P5a)\0005_0256.JPG,0,Jamun,6617a3750737ca60b8d8f507c9f18a62
+train\Mango healthy (P0a)\0001_0155.JPG,0,Mango,f07b0cc85df3dca0d40215f372f22474
+train\Jatropha diseased (P6b)\0018_0086.JPG,1,Jatropha,b0d79b0fdeda5f4262001fac4e970ee6
+train\Pomegranate healthy (P9a)\0009_0014.JPG,0,Pomegranate,7e3d03c75f9febfb6b3a4364d8c8f480
+train\Jamun healthy (P5a)\0005_0168.JPG,0,Jamun,9aa80b9ed79b92db43e9c59511e5ad94
+train\Arjun healthy (P1b)\0002_0093.JPG,0,Arjun,c2cfe99c24c7778d9d424429316d0e93
+train\Mango diseased (P0b)\0012_0204.JPG,1,Mango,ff8e0bbbe115d4540fb24f964973f4e3
+train\Jamun diseased (P5b)\0017_0316.JPG,1,Jamun,8530797681a1f95eb4b8606d92b6190c
+train\Jamun healthy (P5a)\0005_0120.JPG,0,Jamun,6a76582212b6d3341bcb0b49b33531c6
+train\Pomegranate diseased (P9b)\0020_0178.JPG,1,Pomegranate,a9b11393dddeff82da187dff5b9a3ce2
+train\Pongamia Pinnata diseased (P7b)\0019_0098.JPG,1,Pongamia Pinnata,fe0e6d9e93b6d2883ed30672e359142d
+train\Lemon diseased (P10b)\0021_0052.JPG,1,Lemon,01ff62c2fcce22306d0272a3ea242c2b
+train\Arjun healthy (P1b)\0002_0034.JPG,0,Arjun,3e80f0c814287b74550d632994b57faf
+train\Gauva diseased (P3b)\0015_0069.JPG,1,Gauva,d7571db8b5966192731c9bcb752882ee
+train\Arjun healthy (P1b)\0002_0215.JPG,0,Arjun,1d12c09f6badb075508dd531829fcae0
+train\Jamun diseased (P5b)\0017_0235.JPG,1,Jamun,3a9a07f9577cf38ccdbd2306df05ec4a
+train\Mango healthy (P0a)\0001_0161.JPG,0,Mango,d71fd7f1a49c6591c8b6b8b1752f8107
+train\Jamun healthy (P5a)\0005_0118.JPG,0,Jamun,689ac31319e77f039812b71e63d7d003
+train\Gauva diseased (P3b)\0015_0133.JPG,1,Gauva,a841229afea52a23761f13ed90199509
+train\Arjun diseased (P1a)\0013_0052.JPG,1,Arjun,160ff000a34dc178f387f3bcca7cd735
+train\Mango diseased (P0b)\0012_0262.JPG,1,Mango,e453121d426619565a3a096433e34186
+train\Arjun healthy (P1b)\0002_0146.JPG,0,Arjun,ea129123613974f7d9da4cc5d2033953
+train\Jamun healthy (P5a)\0005_0255.JPG,0,Jamun,29c19fa0e8ee2611a60347a97f618bae
+train\Pongamia Pinnata diseased (P7b)\0019_0051.JPG,1,Pongamia Pinnata,1b50f6c82ad2b310f4feb33124d47996
+train\Gauva healthy (P3a)\0004_0020.JPG,0,Gauva,0cad6cc423d56163d2686f70f17110ce
+train\Bael diseased (P4b)\0016_0113.JPG,1,Bael,28df25f8d129eb8ea88116ec6cff688f
+train\Lemon healthy (P10a)\0010_0078.JPG,0,Lemon,279f637ff5c1b9f9bd0e902dcc7934d9
+train\Pongamia Pinnata healthy (P7a)\0007_0322.JPG,0,Pongamia Pinnata,7a36ef41c989d7c8e499ce20fa26c129
+train\Lemon diseased (P10b)\0021_0058.JPG,1,Lemon,f81c425458f120c4a2e043e1c9dd2b80
+train\Pomegranate diseased (P9b)\0020_0093.JPG,1,Pomegranate,74d74b3d2ab92ca08e9d668b44fbdf0c
+train\Gauva diseased (P3b)\0015_0018.JPG,1,Gauva,ff981562417a562ce240ca31c94d03b7
+train\Pongamia Pinnata diseased (P7b)\0019_0206.JPG,1,Pongamia Pinnata,2cd3328eda9176f4cdfd2034251e56bb
+train\Arjun healthy (P1b)\0002_0037.JPG,0,Arjun,a6a8530e6930d86b08ded0e58b853a6f
+train\Mango healthy (P0a)\0001_0125.JPG,0,Mango,09a04430af87d54ff9f33fc8bc0b05c1
+train\Jamun diseased (P5b)\0017_0254.JPG,1,Jamun,54b9be0c3e8e7c2545492a92213759d2
+train\Arjun diseased (P1a)\0013_0130.JPG,1,Arjun,1ccc0ff351eca61fa7992b6ec09f1f18
+train\Lemon healthy (P10a)\0010_0027.JPG,0,Lemon,0bfc2d3c2d0cbde1a61abf3cecf6f7f3
+train\Basil healthy (P8)\0008_0139.JPG,0,Basil,05632b60d8651f12502f3faeb01189fc
+train\Pongamia Pinnata diseased (P7b)\0019_0161.JPG,1,Pongamia Pinnata,4a58202ffdeeec3c9ae0b89e030fee3a
+train\Jatropha healthy (P6a)\0006_0052.JPG,0,Jatropha,31d3e4f5f78e695634c98d5294309022
+train\Pomegranate healthy (P9a)\0009_0092.JPG,0,Pomegranate,e3d8a0a152a6adf42d2a232296927a36
+train\Mango diseased (P0b)\0012_0164.JPG,1,Mango,d6ac8171a9980560480bdc10c6ef241f
+train\Jamun diseased (P5b)\0017_0065.JPG,1,Jamun,e2b34aa2d7f79b94d1b3d6f760edd1fd
+train\Pomegranate diseased (P9b)\0020_0174.JPG,1,Pomegranate,2f71026b8e1b42a1c373229af2cd59f0
+train\Gauva healthy (P3a)\0004_0064.JPG,0,Gauva,881f44c54a37fa3adca64cd236571ecb
+train\Pomegranate healthy (P9a)\0009_0039.JPG,0,Pomegranate,25b534b0d1db88009fb43372b8462517
+train\Jamun diseased (P5b)\0017_0111.JPG,1,Jamun,ceaf8e26b7f4ed9bf02397d4f9c1b1a3
+train\Basil healthy (P8)\0008_0014.JPG,0,Basil,aba4af4baf8adbe9cbdc4f889e9f6887
+train\Bael diseased (P4b)\0016_0057.JPG,1,Bael,5ccf12867097717f3d763378b72c0fe7
+train\Jatropha healthy (P6a)\0006_0028.JPG,0,Jatropha,1a7e7367c65f15f108a6b0a0ae740077
+train\Mango healthy (P0a)\0001_0081.JPG,0,Mango,029500c7ff81c8c51a115d10dc5dcd42
+train\Jatropha diseased (P6b)\0018_0117.JPG,1,Jatropha,452611f4fabd53a4bba3095b56cca816
+train\Basil healthy (P8)\0008_0102.JPG,0,Basil,ba43c115884bdd4bc4d8d7bc159e41a8
+train\Jatropha diseased (P6b)\0018_0066.JPG,1,Jatropha,96d24a82d4c9c9f4fcad869ac54d3a4b
+train\Jamun healthy (P5a)\0005_0127.JPG,0,Jamun,10148e549856fc433a9c1872f8484c73
+train\Mango diseased (P0b)\0012_0233.JPG,1,Mango,267c2812554ccb9fbc8fdd8b245f6b5a
+train\Jatropha diseased (P6b)\0018_0020.JPG,1,Jatropha,18e2cb0a88aa9ca2b6e9ff8e3b13a311
+train\Pomegranate diseased (P9b)\0020_0205.JPG,1,Pomegranate,c39dc32e99f6d64621c849b728bc3964
+train\Mango diseased (P0b)\0012_0171.JPG,1,Mango,aa3003cc758f3d1463c0cf0460bddb03
+train\Jamun diseased (P5b)\0017_0226.JPG,1,Jamun,a42c6ba93dab2f7ae8aae590a60127b6
+train\Pongamia Pinnata diseased (P7b)\0019_0167.JPG,1,Pongamia Pinnata,a3fd91125103d0e425455cb6a588c77e
+train\Jatropha diseased (P6b)\0018_0050.JPG,1,Jatropha,63ce063fc259997ab797cfe921fac92f
+train\Jamun diseased (P5b)\0017_0219.JPG,1,Jamun,ef12fac6f5d29d98ca9a3f46f26a2247
+train\Alstonia Scholaris diseased (P2a)\0014_0025.JPG,1,Alstonia Scholaris,21e5753e19ef27176b9a902384eaf896
+train\Jamun healthy (P5a)\0005_0153.JPG,0,Jamun,22a1f57fe15411bd2d38b2389e8258bc
+train\Arjun diseased (P1a)\0013_0112.JPG,1,Arjun,27a504720d331aa47009cc13b4b64961
+train\Jatropha healthy (P6a)\0006_0083.JPG,0,Jatropha,a66ba9ebbd6368f1ecdd9385c3e313fa
+train\Jamun diseased (P5b)\0017_0155.JPG,1,Jamun,455b118f323081ff8b1baa040753da7c
+train\Gauva healthy (P3a)\0004_0238.JPG,0,Gauva,ea2f78386403dccbb7ff2593e58f0d2a
+train\Jatropha healthy (P6a)\0006_0063.JPG,0,Jatropha,7b6da3bd438525904cf24595ff75b51b
+train\Lemon healthy (P10a)\0010_0082.JPG,0,Lemon,f6e8024f50fdc3e27540ffdb2da5f6c7
+train\Alstonia Scholaris diseased (P2a)\0014_0078.JPG,1,Alstonia Scholaris,bd04bd9f8d796eb01597d12f00d3a357
+train\Alstonia Scholaris diseased (P2a)\0014_0043.JPG,1,Alstonia Scholaris,da470d57fb8aa6821887573006decdf9
+train\Pongamia Pinnata diseased (P7b)\0019_0023.JPG,1,Pongamia Pinnata,96ea0dfdc1f7eae5f73392138900910a
+train\Lemon healthy (P10a)\0010_0021.JPG,0,Lemon,e9b38c312abe3249c82ab6591b502b27
+train\Jamun diseased (P5b)\0017_0309.JPG,1,Jamun,c816b544736e4b4e33afc00b5a63cad4
+train\Chinar diseased (P11b)\0022_0052.JPG,1,Chinar,dc310a047ec1cebc5b8df20c61b06259
+train\Chinar healthy (P11a)\0011_0069.JPG,0,Chinar,96e905ab4d587f3e111953129f647b9e
+train\Arjun healthy (P1b)\0002_0120.JPG,0,Arjun,1b67fd4be45615231517c12fdd98fa23
+train\Pongamia Pinnata healthy (P7a)\0007_0072.JPG,0,Pongamia Pinnata,09e0d27b125ab306cb407ce6f46874a3
+train\Jamun healthy (P5a)\0005_0056.JPG,0,Jamun,a46bdcee805573a550208fa639aa0713
+train\Pongamia Pinnata diseased (P7b)\0019_0140.JPG,1,Pongamia Pinnata,b727d9d93bc0736195f5ac304e16b97a
+train\Bael diseased (P4b)\0016_0012.JPG,1,Bael,0d58bb6bbdb2a6660e2bee2147c5f7eb
+train\Chinar diseased (P11b)\0022_0119.JPG,1,Chinar,8daf35ffe5d94d65520ba7564b752e2b
+train\Mango healthy (P0a)\0001_0148.JPG,0,Mango,53ab849502faff72f7ff272b171f0c42
+train\Arjun healthy (P1b)\0002_0218.JPG,0,Arjun,d914eef393cd878aeee4ab774be27839
+train\Chinar healthy (P11a)\0011_0055.JPG,0,Chinar,ad08f28fed945782ac823f99df794d69
+train\Lemon healthy (P10a)\0010_0130.JPG,0,Lemon,e61880f2f50b42fff0bbe9d0db94d38f
+train\Pomegranate diseased (P9b)\0020_0157.JPG,1,Pomegranate,c837acf0940ec363081c2335c05bb99b
+train\Gauva healthy (P3a)\0004_0241.JPG,0,Gauva,ee82ce23f4c9d871b93ddb72c9597279
+train\Alstonia Scholaris diseased (P2a)\0014_0082.JPG,1,Alstonia Scholaris,6d2ce9f7a067601305db1e053a8b1259
+train\Jatropha healthy (P6a)\0006_0097.JPG,0,Jatropha,16cf65930b83b5fd2b143b8c6a152df1
+train\Alstonia Scholaris healthy (P2b)\0003_0088.JPG,0,Alstonia Scholaris,5e04b19e673bfd0a5cd649558d739e6f
+train\Gauva diseased (P3b)\0015_0051.JPG,1,Gauva,d21c05cf9bc6506c1a2fab9039df0dc2
+train\Mango diseased (P0b)\0012_0221.JPG,1,Mango,d2e71f03ab5d02975a6a65b298b7a6bd
+train\Pomegranate healthy (P9a)\0009_0129.JPG,0,Pomegranate,3637d5e241be7e460e12fea7400c8b9d
+train\Pomegranate diseased (P9b)\0020_0215.JPG,1,Pomegranate,3f882dc229214eca5056b63c6ae75a0b
+train\Gauva healthy (P3a)\0004_0170.JPG,0,Gauva,bd51a6ae2a0b29a6e794eee74c219e43
+train\Jamun healthy (P5a)\0005_0156.JPG,0,Jamun,43a1d65e6b926680dd91ea1ed6471f7f
+train\Pongamia Pinnata healthy (P7a)\0007_0263.JPG,0,Pongamia Pinnata,2b2e02b2f13964e9c2c7143423cecad9
+train\Arjun diseased (P1a)\0013_0094.JPG,1,Arjun,052e4c98e17e832722fe878f25aae9b2
+train\Alstonia Scholaris diseased (P2a)\0014_0214.JPG,1,Alstonia Scholaris,609b90069fa3931e3f21f2f67dbd7d5b
+train\Pongamia Pinnata diseased (P7b)\0019_0022.JPG,1,Pongamia Pinnata,8ca6fedc657a6a6e53061569d215f0f7
+train\Jatropha diseased (P6b)\0018_0100.JPG,1,Jatropha,60831b612694997cbfb27abeea62c6c9
+train\Lemon diseased (P10b)\0021_0064.JPG,1,Lemon,b746e0f1de7173f93174a734cee5fc67
+train\Jamun diseased (P5b)\0017_0136.JPG,1,Jamun,b8cad2875c605c916361360dbdeff73f
+train\Bael diseased (P4b)\0016_0064.JPG,1,Bael,ef9eb00cc1cb3ec0a36b4c2344b8f108
+train\Gauva healthy (P3a)\0004_0212.JPG,0,Gauva,828a1b6eb154dd99efa6db6cce03ad04
+train\Basil healthy (P8)\0008_0045.JPG,0,Basil,f14e43fc53ca51d3f09d82e15ef4822b
+train\Alstonia Scholaris healthy (P2b)\0003_0178.JPG,0,Alstonia Scholaris,b61bce7915601c7b9ba4f7f2f954a356
+train\Arjun healthy (P1b)\0002_0060.JPG,0,Arjun,024dd7ee87701056965993ed22eeb924
+train\Alstonia Scholaris healthy (P2b)\0003_0108.JPG,0,Alstonia Scholaris,9c7ba34af9e24392ade149efc8b84183
+train\Arjun healthy (P1b)\0002_0095.JPG,0,Arjun,cf120fe34d7c2fe1abeb9baadbb134cf
+train\Pomegranate diseased (P9b)\0020_0262.JPG,1,Pomegranate,b91b19d77a6cd11be02cb887968893fe
+train\Mango diseased (P0b)\0012_0129.JPG,1,Mango,0e864901735c0444f501a6c6b1eb6c54
+train\Pongamia Pinnata healthy (P7a)\0007_0288.JPG,0,Pongamia Pinnata,eac333aa7144fa65049d4efa098ea92f
+train\Alstonia Scholaris diseased (P2a)\0014_0252.JPG,1,Alstonia Scholaris,4b9c335bc6856c11b7a8306047842006
+train\Jamun healthy (P5a)\0005_0201.JPG,0,Jamun,2daa1110dac4d70127793e5558e80988
+train\Lemon healthy (P10a)\0010_0148.JPG,0,Lemon,0599420eee0d9cfd0df7a91b0b36726b
+train\Jatropha diseased (P6b)\0018_0112.JPG,1,Jatropha,cd3a09ccdda1f18048b0fad3efc0a471
+train\Mango diseased (P0b)\0012_0090.JPG,1,Mango,40851ecacc1bc145923c99d226567135
+train\Basil healthy (P8)\0008_0126.JPG,0,Basil,7ee6a02df66ad87594ece6579494b56f
+train\Pomegranate diseased (P9b)\0020_0251.JPG,1,Pomegranate,ccc6b8da9bbed125c3250c76f40e3f83
+train\Chinar diseased (P11b)\0022_0047.JPG,1,Chinar,644a07f355ff7c34b600c4c1a9e92cbf
+train\Pongamia Pinnata healthy (P7a)\0007_0145.JPG,0,Pongamia Pinnata,2bc7470ade1a15abd1a1fe62dc93ade5
+train\Basil healthy (P8)\0008_0021.JPG,0,Basil,b19e7d07d93950f87d600a9edee8f81c
+train\Jamun diseased (P5b)\0017_0304.JPG,1,Jamun,46b820cd522df7f05be7587ce3eba0cf
+train\Mango diseased (P0b)\0012_0107.JPG,1,Mango,9e42042dba334e343ac8701d60116e46
+train\Chinar healthy (P11a)\0011_0013.JPG,0,Chinar,9d3daf52cf4b918c6e6d79cc3962e0fd
+train\Arjun diseased (P1a)\0013_0146.JPG,1,Arjun,cbc90452fa5c4ed48b021916e57f3263
+train\Jatropha diseased (P6b)\0018_0048.JPG,1,Jatropha,77f68d08e8a00c56b6f684eefee4a6bf
+train\Jamun diseased (P5b)\0017_0326.JPG,1,Jamun,9e6e5cef4248921f8d9a8c1541c4f7c3
+train\Mango diseased (P0b)\0012_0169.JPG,1,Mango,03dba6b2a7b2a8fffa77b9c2697084b2
+train\Pongamia Pinnata healthy (P7a)\0007_0036.JPG,0,Pongamia Pinnata,1e92e1ce471a8bb079e9fc3ecc4273d1
+train\Jamun diseased (P5b)\0017_0291.JPG,1,Jamun,e0c9bd4eabfede87bac43d5e229e3d4d
+train\Jamun diseased (P5b)\0017_0273.JPG,1,Jamun,c879c30b379b82f61c5b6ee0251f5580
+train\Bael diseased (P4b)\0016_0071.JPG,1,Bael,9b333ce310a5a3002bc898beefc0a61f
+train\Jamun diseased (P5b)\0017_0119.JPG,1,Jamun,ce08a1bad2d29c23bfb18111617bbdef
+train\Jatropha diseased (P6b)\0018_0052.JPG,1,Jatropha,7353f97ed6849abe57f9d744cbcf3f78
+train\Jatropha healthy (P6a)\0006_0045.JPG,0,Jatropha,e36362475830ddf392a746bdec0d279f
+train\Pomegranate healthy (P9a)\0009_0126.JPG,0,Pomegranate,86bfc28cba222bfb8ee0de65e1760e48
+train\Jamun diseased (P5b)\0017_0060.JPG,1,Jamun,f92c7afec4c357f65ac3bfbcd5546406
+train\Pongamia Pinnata diseased (P7b)\0019_0198.JPG,1,Pongamia Pinnata,bd59b132224673a72b860084c11db7de
+train\Gauva healthy (P3a)\0004_0109.JPG,0,Gauva,1f19359a87911b9cc4cafb4b8b35278a
+train\Basil healthy (P8)\0008_0110.JPG,0,Basil,4a00d9c00d9de2a5f15a15f02dd9da7c
+train\Pongamia Pinnata healthy (P7a)\0007_0018.JPG,0,Pongamia Pinnata,7148e5f2aea4789d7ea8d026843529cb
+train\Arjun diseased (P1a)\0013_0048.JPG,1,Arjun,0eb4b6a7bcd9a31edc8d03f18bdf4592
+train\Jatropha diseased (P6b)\0018_0014.JPG,1,Jatropha,7ee22b37c4d15a5305ae140620672d4a
+train\Mango healthy (P0a)\0001_0141.JPG,0,Mango,53e898ba6dd868cd78f347e95a91323e
+train\Jatropha healthy (P6a)\0006_0021.JPG,0,Jatropha,81665f57848182bb4fb853eed5b197ff
+train\Mango healthy (P0a)\0001_0037.JPG,0,Mango,8c2f80ef20389afa8c0fe49806897181
+train\Pomegranate healthy (P9a)\0009_0176.JPG,0,Pomegranate,4756cb7e85ddfc01a11472d8d5393c5f
+train\Chinar healthy (P11a)\0011_0077.JPG,0,Chinar,00b5db1d69aff50f62521c54dd52b473
+train\Arjun diseased (P1a)\0013_0082.JPG,1,Arjun,93c8f9ec7b9eaa21a1066e177659208a
+train\Mango healthy (P0a)\0001_0106.JPG,0,Mango,f1a2784c3abe192507ed6e4afd559c64
+train\Chinar healthy (P11a)\0011_0040.JPG,0,Chinar,c375a33068244c54caab1f92dd1409e0
+train\Arjun diseased (P1a)\0013_0034.JPG,1,Arjun,69090eb405bf1419b45338e64a83f8d2
+train\Alstonia Scholaris healthy (P2b)\0003_0107.JPG,0,Alstonia Scholaris,b56fd4c9cf504aeac1e9d091bb8e0f59
+train\Pomegranate healthy (P9a)\0009_0063.JPG,0,Pomegranate,fc2ea82f78d2fbf3c3e70b4e540726b5
+train\Gauva healthy (P3a)\0004_0265.JPG,0,Gauva,b840c0ab269eafdc075935f9c296f016
+train\Mango diseased (P0b)\0012_0014.JPG,1,Mango,2ae2f352063362b370ae20a23bef20c1
+train\Pongamia Pinnata healthy (P7a)\0007_0031.JPG,0,Pongamia Pinnata,41f3eb05a2aa4f6641d46a97d5dffdb2
+train\Pongamia Pinnata healthy (P7a)\0007_0193.JPG,0,Pongamia Pinnata,a288864883dfabfe8fe82d6127eefd0c
+train\Gauva healthy (P3a)\0004_0182.JPG,0,Gauva,7650caa7e5ef9626df796fa85e3e425a
+train\Arjun healthy (P1b)\0002_0128.JPG,0,Arjun,ee32f3e98dce3e37b114569732c164eb
+train\Jamun healthy (P5a)\0005_0179.JPG,0,Jamun,1613345670d7ec72843a3c29b08970fc
+train\Alstonia Scholaris healthy (P2b)\0003_0047.JPG,0,Alstonia Scholaris,af84f08f05cc6987194b1b8bba3c311c
+train\Gauva healthy (P3a)\0004_0184.JPG,0,Gauva,552f19bb8d1d78a2ec87ec21a33bb831
+train\Pongamia Pinnata healthy (P7a)\0007_0318.JPG,0,Pongamia Pinnata,1e101b15596ef0bd990bb91d7746fb0e
+train\Jamun healthy (P5a)\0005_0125.JPG,0,Jamun,0eeee022d10d513916055aab2b3be1d7
+train\Bael diseased (P4b)\0016_0033.JPG,1,Bael,32167cb2ca036ddc882997d57938a076
+train\Pomegranate diseased (P9b)\0020_0169.JPG,1,Pomegranate,c5f72e36560ccf53e535ba0310edfa82
+train\Mango diseased (P0b)\0012_0244.JPG,1,Mango,528ce03d32afb7552bf53725e1f3bd5d
+train\Chinar diseased (P11b)\0022_0115.JPG,1,Chinar,4ad3527cd67499d338bc58b6d20c15f7
+train\Jamun diseased (P5b)\0017_0241.JPG,1,Jamun,0de9f94617fb5fc6eab6660427e901b8
+train\Pomegranate healthy (P9a)\0009_0271.JPG,0,Pomegranate,f9ec86aaf7bb26481af63d1c467c81ca
+train\Jamun healthy (P5a)\0005_0033.JPG,0,Jamun,efcf7361106e0fa5bd22b8f79acfe4b9
+train\Basil healthy (P8)\0008_0044.JPG,0,Basil,ceb592c0e297396712b5b6379768c162
+train\Alstonia Scholaris diseased (P2a)\0014_0062.JPG,1,Alstonia Scholaris,a9576ff27ce86b7c31704ba31e678a20
+train\Alstonia Scholaris healthy (P2b)\0003_0157.JPG,0,Alstonia Scholaris,1956cfa5be6c366d17235fc9132e2f21
+train\Pomegranate diseased (P9b)\0020_0090.JPG,1,Pomegranate,73a7a4c90f626cd54d9b33492afa724f
+train\Alstonia Scholaris diseased (P2a)\0014_0075.JPG,1,Alstonia Scholaris,d69846b88eb93d1da636bea518b5d6b9
+train\Gauva healthy (P3a)\0004_0148.JPG,0,Gauva,a7eb4b2e80319409b5ece21af7828a30
+train\Alstonia Scholaris diseased (P2a)\0014_0232.JPG,1,Alstonia Scholaris,1bc51828f2e96e13d8161dd9ab5e6f52
+train\Gauva healthy (P3a)\0004_0172.JPG,0,Gauva,21a3ae78ba7a84a27017946d3379e3ab
+train\Mango diseased (P0b)\0012_0191.JPG,1,Mango,04b69deb9a7a6849fcec7582fd3bd42b
+train\Jamun diseased (P5b)\0017_0186.JPG,1,Jamun,96742fb7d80e9552245f86037d1d20e6
+train\Chinar healthy (P11a)\0011_0092.JPG,0,Chinar,4df7f7c644e12047024c5f9cd5cb3652
+train\Pomegranate healthy (P9a)\0009_0173.JPG,0,Pomegranate,ffc83e114244c0b481491560f3c247aa
+train\Chinar diseased (P11b)\0022_0082.JPG,1,Chinar,5fbbfef6d3f518c8e12d947191322c53
+train\Arjun diseased (P1a)\0013_0103.JPG,1,Arjun,24c37f0884da71903fb70639f12cb5da
+train\Arjun healthy (P1b)\0002_0032.JPG,0,Arjun,bc206841440d89767afa5c213b477666
+train\Pomegranate diseased (P9b)\0020_0062.JPG,1,Pomegranate,e9fcfe18aa1fdbd0c1374b3b04bf7b2c
+train\Gauva healthy (P3a)\0004_0196.JPG,0,Gauva,bb7c13e08a7049cd4ace2c969522ea32
+train\Mango diseased (P0b)\0012_0246.JPG,1,Mango,c0488f65be4a19b584af8da2b4dab958
+train\Pongamia Pinnata healthy (P7a)\0007_0201.JPG,0,Pongamia Pinnata,b68552f4b0fefb3b455091a051bd07f9
+train\Lemon diseased (P10b)\0021_0066.JPG,1,Lemon,83ffd3f899a6dddd911ad09855909424
+train\Gauva healthy (P3a)\0004_0188.JPG,0,Gauva,b0f975820cb4973f9b0a1fe230df5237
+train\Pongamia Pinnata healthy (P7a)\0007_0112.JPG,0,Pongamia Pinnata,1afcfaec743e37dfcaa21f2527ac25ae
+train\Gauva healthy (P3a)\0004_0190.JPG,0,Gauva,7d04756a606181a7fa6152294956e7e5
+train\Arjun healthy (P1b)\0002_0132.JPG,0,Arjun,e8650157e04418b7b7d778bb5c0f2ddf
+train\Pongamia Pinnata diseased (P7b)\0019_0110.JPG,1,Pongamia Pinnata,06935da27950515bcc27538636008567
+train\Pomegranate diseased (P9b)\0020_0095.JPG,1,Pomegranate,cecbdca3022b4c4b0d383757c3456c2a
+train\Arjun diseased (P1a)\0013_0182.JPG,1,Arjun,fc8a775a643eda7d1df69e7a66697414
+train\Alstonia Scholaris healthy (P2b)\0003_0159.JPG,0,Alstonia Scholaris,a49d6d08d8412999ab17ef9c2e43e65c
+train\Gauva healthy (P3a)\0004_0126.JPG,0,Gauva,ba746ebb840df840a5ce19f4020e6b41
+train\Chinar diseased (P11b)\0022_0043.JPG,1,Chinar,8abc3e09ed5fb10562a05b044000d201
+train\Jamun healthy (P5a)\0005_0099.JPG,0,Jamun,09455aa5d0122fab754fe567635c20f5
+train\Alstonia Scholaris healthy (P2b)\0003_0046.JPG,0,Alstonia Scholaris,354d618c05c7f28a351ddfb33e4707b6
+train\Alstonia Scholaris diseased (P2a)\0014_0155.JPG,1,Alstonia Scholaris,d9f80b5cbfb8618d4818aa57eddbc8a5
+train\Jamun healthy (P5a)\0005_0252.JPG,0,Jamun,e066651996205cf30042928d66132d74
+train\Alstonia Scholaris diseased (P2a)\0014_0014.JPG,1,Alstonia Scholaris,459d74fc8814b87716c162e7b4166421
+train\Jamun diseased (P5b)\0017_0039.JPG,1,Jamun,4dbc6b31949e896225ee67adff4eab16
+train\Pomegranate healthy (P9a)\0009_0163.JPG,0,Pomegranate,849022cdf96667f57bdbda6762d168a8
+train\Chinar healthy (P11a)\0011_0085.JPG,0,Chinar,a19ab794b554ce3ba82cb3e28386f699
+train\Pongamia Pinnata healthy (P7a)\0007_0313.JPG,0,Pongamia Pinnata,642d07173c19b0cd87275c941f39bd21
+train\Pongamia Pinnata diseased (P7b)\0019_0079.JPG,1,Pongamia Pinnata,6eaf9d6fb98b36c93af22bea5c9e80ba
+train\Basil healthy (P8)\0008_0050.JPG,0,Basil,ebd97b73a8e1f7c84da0c2a08fb97f8d
+train\Jamun diseased (P5b)\0017_0283.JPG,1,Jamun,4749d706eb69cbcf0a9b68dbf87f9a25
+train\Bael diseased (P4b)\0016_0082.JPG,1,Bael,fcdbbb8e264b6cd2bec529d64d812637
+train\Arjun healthy (P1b)\0002_0079.JPG,0,Arjun,d6b58e49704db3d207f7beaf4b96fb90
+train\Chinar diseased (P11b)\0022_0089.JPG,1,Chinar,ec02368a67bd05e95e2af87bc1f19f2c
+train\Pongamia Pinnata healthy (P7a)\0007_0286.JPG,0,Pongamia Pinnata,0d21739815cd6475fd16dc215d509c81
+train\Pongamia Pinnata healthy (P7a)\0007_0098.JPG,0,Pongamia Pinnata,d44698ee7cd19abefb7ba282cf8bab63
+train\Alstonia Scholaris diseased (P2a)\0014_0055.JPG,1,Alstonia Scholaris,c018eb08293670edf0be2eed5fc4a46f
+train\Alstonia Scholaris diseased (P2a)\0014_0150.JPG,1,Alstonia Scholaris,7cdda002009fb6889212e803c46b3e7f
+train\Pongamia Pinnata healthy (P7a)\0007_0124.JPG,0,Pongamia Pinnata,7bfba58e89ea11622063d8092ff413bf
+train\Mango diseased (P0b)\0012_0056.JPG,1,Mango,c91442be6a786d56a72f88118bd5a334
+train\Lemon diseased (P10b)\0021_0047.JPG,1,Lemon,e015f87373b392135bc229bdeb41246a
+train\Pongamia Pinnata healthy (P7a)\0007_0192.JPG,0,Pongamia Pinnata,5da9e6c30fb8efa8b33d1b831eb23ae2
+train\Jamun healthy (P5a)\0005_0139.JPG,0,Jamun,3f9199a61f1f18ad24137bf775bfd29d
+train\Arjun diseased (P1a)\0013_0074.JPG,1,Arjun,95ed781db10dd8e529f4e484ffeeb322
+train\Alstonia Scholaris diseased (P2a)\0014_0019.JPG,1,Alstonia Scholaris,2b0068505a72d3aa1ccf246b15ce535f
+train\Gauva healthy (P3a)\0004_0226.JPG,0,Gauva,4e92243499948f29847bb8d4f5c2cf59
+train\Pongamia Pinnata diseased (P7b)\0019_0195.JPG,1,Pongamia Pinnata,c32ac845cce577899c2e821a5127dbc8
+train\Alstonia Scholaris diseased (P2a)\0014_0185.JPG,1,Alstonia Scholaris,c5287cd8765eaedf52c212d551ca6d3a
+train\Pomegranate healthy (P9a)\0009_0165.JPG,0,Pomegranate,76b5f0b7b5f0a074183c1aa281218f13
+train\Mango diseased (P0b)\0012_0082.JPG,1,Mango,6d7f4356a63f5de8d0022571bb63a3f4
+train\Bael diseased (P4b)\0016_0106.JPG,1,Bael,d5fd17736655f03fe398f1424cd6a309
+train\Jamun diseased (P5b)\0017_0050.JPG,1,Jamun,8e2fcd30f4e8758950f76033fcd982a0
+train\Basil healthy (P8)\0008_0140.JPG,0,Basil,28a205127ec55af7fde7a6a2e4f77525
+train\Pomegranate healthy (P9a)\0009_0058.JPG,0,Pomegranate,d9150eeeabbf3d97a3953085ef97bcf5
+train\Arjun healthy (P1b)\0002_0049.JPG,0,Arjun,1b0cb70fb029430905770456f408e6e2
+train\Arjun diseased (P1a)\0013_0198.JPG,1,Arjun,a7bdaaac86dea2e38f00b3fea1f9aa68
+train\Mango healthy (P0a)\0001_0012.JPG,0,Mango,99d376d5b9497ef182f875e09b241f50
+train\Alstonia Scholaris healthy (P2b)\0003_0134.JPG,0,Alstonia Scholaris,2b6b7b5ecd315e048f06120ef314afcf
+train\Alstonia Scholaris healthy (P2b)\0003_0092.JPG,0,Alstonia Scholaris,70a92c131071ddd992b34ee1a1e22778
+train\Pongamia Pinnata healthy (P7a)\0007_0279.JPG,0,Pongamia Pinnata,3e87de4cbb8c9943be049fd4054619db
+train\Alstonia Scholaris healthy (P2b)\0003_0154.JPG,0,Alstonia Scholaris,387c2a19cab726a098e56cdd00d4c15e
+train\Gauva healthy (P3a)\0004_0100.JPG,0,Gauva,79ebd8e8f9e579b7319f26e35faecd57
+train\Mango diseased (P0b)\0012_0133.JPG,1,Mango,5f9f67dfe446d178d487d74e2dcbf7e5
+train\Basil healthy (P8)\0008_0081.JPG,0,Basil,6ba0c377dd6d59fdde527c0ef4ffe854
+train\Arjun diseased (P1a)\0013_0191.JPG,1,Arjun,fbd62a49ddcba5ddb4677cd635895785
+train\Jamun diseased (P5b)\0017_0247.JPG,1,Jamun,f7d86178d0bffa7754e3011814235bd9
+train\Lemon healthy (P10a)\0010_0159.JPG,0,Lemon,62ec6c25895abe469b5ea13c0090dc37
+train\Pomegranate diseased (P9b)\0020_0250.JPG,1,Pomegranate,f329f09a01677b0fddb55e7afba09f19
+train\Pongamia Pinnata healthy (P7a)\0007_0252.JPG,0,Pongamia Pinnata,c44bd0b2eb31feb7f6be29151cd50ae6
+train\Pongamia Pinnata diseased (P7b)\0019_0169.JPG,1,Pongamia Pinnata,e2335aa2bd2ee7b4b76a7fc945a4a763
+train\Pongamia Pinnata diseased (P7b)\0019_0124.JPG,1,Pongamia Pinnata,4ebdd9f3dc50dddc77433836bcf55b4f
+train\Pomegranate diseased (P9b)\0020_0038.JPG,1,Pomegranate,c89f54d9c2da033e4d8542a5464a0991
+train\Alstonia Scholaris diseased (P2a)\0014_0050.JPG,1,Alstonia Scholaris,6f9f59d679b8626f71c7ffb6b10520d8
+train\Alstonia Scholaris diseased (P2a)\0014_0121.JPG,1,Alstonia Scholaris,e0913cfbbb430eb913406e2461c9674c
+train\Pomegranate healthy (P9a)\0009_0048.JPG,0,Pomegranate,a096507ff8f8beecb807cb8c4d755823
+train\Pomegranate diseased (P9b)\0020_0083.JPG,1,Pomegranate,3be6accc3c02cc48d51837d0f35638c1
+train\Gauva healthy (P3a)\0004_0186.JPG,0,Gauva,861b24c34176bc1aae984670e7107134
+train\Chinar diseased (P11b)\0022_0076.JPG,1,Chinar,5b9c12b70ac450e617bcd7f11d004589
+train\Jamun diseased (P5b)\0017_0266.JPG,1,Jamun,9cadbc59a9e7f632ec96cecfbfd09a9d
+train\Pomegranate healthy (P9a)\0009_0037.JPG,0,Pomegranate,8f157c636bd7b3036c4e28240defdec6
+train\Arjun diseased (P1a)\0013_0080.JPG,1,Arjun,a4075d122809cacb9b91aa9a61229cbc
+train\Pomegranate healthy (P9a)\0009_0106.JPG,0,Pomegranate,8b555f95381c53c584572fb3411e8fdb
+train\Pongamia Pinnata healthy (P7a)\0007_0307.JPG,0,Pongamia Pinnata,1d17dadba72c2236ca1593110d59c419
+train\Pongamia Pinnata healthy (P7a)\0007_0320.JPG,0,Pongamia Pinnata,8704dd5a7b027ba5616f907c5d9d0122
+train\Jamun healthy (P5a)\0005_0188.JPG,0,Jamun,67bfff2d2429100c15e6eeb847c1f4e8
+train\Pongamia Pinnata diseased (P7b)\0019_0049.JPG,1,Pongamia Pinnata,07ff571800d94007679ec1f6f39dfbf5
+train\Arjun diseased (P1a)\0013_0154.JPG,1,Arjun,f5c97ea544a9b091040d36fa4dcf4fd5
+train\Gauva healthy (P3a)\0004_0154.JPG,0,Gauva,e4f619288fc660535ee5416cc025b4a1
+train\Mango diseased (P0b)\0012_0202.JPG,1,Mango,e01987a0b6d53c61ad34eee681c94c36
+train\Lemon healthy (P10a)\0010_0092.JPG,0,Lemon,07791dff2e2806dcdae95ff96ac432f9
+train\Jamun diseased (P5b)\0017_0081.JPG,1,Jamun,3c9aa69f55373e8daa5a12c66a2a731e
+train\Jamun healthy (P5a)\0005_0100.JPG,0,Jamun,bbba351a9170e59329e2050fe7c45c9f
+train\Arjun diseased (P1a)\0013_0202.JPG,1,Arjun,75da479d1f21af07b781e04b54d07dd9
+train\Lemon diseased (P10b)\0021_0045.JPG,1,Lemon,e50ac5a8124930bc15eeafdd2db7ff52
+train\Arjun diseased (P1a)\0013_0081.JPG,1,Arjun,662d94f6ebb71240a276ae5ffa2db719
+train\Basil healthy (P8)\0008_0019.JPG,0,Basil,d7d2ca778259c9aa2e017ebb59ed025f
+train\Pomegranate diseased (P9b)\0020_0221.JPG,1,Pomegranate,061b7ad0a2006d27640f44c32d5263a5
+train\Pomegranate diseased (P9b)\0020_0248.JPG,1,Pomegranate,3858304a71e6450bd3983a52ad639eb1
+train\Mango healthy (P0a)\0001_0100.JPG,0,Mango,23613f77d53e81254cb12a0e036b0bc2
+train\Pongamia Pinnata diseased (P7b)\0019_0097.JPG,1,Pongamia Pinnata,b5b8066a3932095faa0f763a7c7691c4
+train\Mango healthy (P0a)\0001_0162.JPG,0,Mango,2afe0d0b8237b46a59ba9d987d2cfdbd
+train\Arjun diseased (P1a)\0013_0047.JPG,1,Arjun,2367203649db516f31e72ff59b4c13dd
+train\Gauva healthy (P3a)\0004_0272.JPG,0,Gauva,159382e73632e65820f9978be1ebea79
+train\Mango diseased (P0b)\0012_0214.JPG,1,Mango,12f0fc488b7a8e862b6fc14dd6542048
+train\Pomegranate diseased (P9b)\0020_0092.JPG,1,Pomegranate,2c975035e788a3646f66fdfd08a3e1b7
+train\Jamun healthy (P5a)\0005_0279.JPG,0,Jamun,808d76082dd2ef8fed26e6f2dc8d4c6a
+train\Pongamia Pinnata healthy (P7a)\0007_0262.JPG,0,Pongamia Pinnata,d32ba56b2bc89427d35abcc9897d3836
+train\Arjun healthy (P1b)\0002_0020.JPG,0,Arjun,02a417ea4bc14d903cc5977c8d0703d7
+train\Pongamia Pinnata diseased (P7b)\0019_0035.JPG,1,Pongamia Pinnata,8128c1e20b45c8379d1e84c9d646ec3f
+train\Lemon healthy (P10a)\0010_0067.JPG,0,Lemon,f5b714d6d0b2d9cbb973ee6916eb9eb1
+train\Pomegranate diseased (P9b)\0020_0177.JPG,1,Pomegranate,5d2b7c33201c40602f0b292ab7d7b4bb
+train\Jatropha diseased (P6b)\0018_0079.JPG,1,Jatropha,f05f8a27a9e77b76104aa301def39fb1
+train\Gauva diseased (P3b)\0015_0073.JPG,1,Gauva,1cd37478c84a45581d099d159ab040df
+train\Arjun healthy (P1b)\0002_0022.JPG,0,Arjun,a101d824bb866ea3a45c69a8a9a81ec8
+train\Lemon diseased (P10b)\0021_0063.JPG,1,Lemon,d1a4898865437fc6b4a26dd6a8017631
+train\Pomegranate diseased (P9b)\0020_0170.JPG,1,Pomegranate,fa065c4fc1821a69518e18490bd4b872
+train\Bael diseased (P4b)\0016_0020.JPG,1,Bael,35b2d44db3069a4eba7a4e429c3e25ca
+train\Gauva healthy (P3a)\0004_0125.JPG,0,Gauva,bcaa4f81fc3ab5598654f7c98dcd4928
+train\Mango healthy (P0a)\0001_0116.JPG,0,Mango,240ceb18f382011cad398fd03f069852
+train\Jamun diseased (P5b)\0017_0321.JPG,1,Jamun,c0c06593262ed5b7c11a2ca5ac5f5490
+train\Mango healthy (P0a)\0001_0031.JPG,0,Mango,b56c1e34ba29b68310393a4915371e54
+train\Pomegranate diseased (P9b)\0020_0024.JPG,1,Pomegranate,0edfc9e98d6858ed95be98514146fa11
+train\Pomegranate healthy (P9a)\0009_0057.JPG,0,Pomegranate,ecc2d08bb7fea39cabb82dbe252e64eb
+train\Jatropha diseased (P6b)\0018_0111.JPG,1,Jatropha,92394b7b83711c11f61e05461b5afb71
+train\Alstonia Scholaris diseased (P2a)\0014_0051.JPG,1,Alstonia Scholaris,c34e8d834f2da47e962fdcdc832c208a
+train\Pomegranate healthy (P9a)\0009_0243.JPG,0,Pomegranate,abfa7c58db391e6097d83007f7ea737d
+train\Arjun healthy (P1b)\0002_0201.JPG,0,Arjun,d8b2073d2e841ea566e86c5d547a0284
+train\Chinar diseased (P11b)\0022_0113.JPG,1,Chinar,c9b33f2b39f77059d0261dcd05a276ce
+train\Pomegranate healthy (P9a)\0009_0273.JPG,0,Pomegranate,c0b2537ef74d871d936017e484e87e70
+train\Mango diseased (P0b)\0012_0018.JPG,1,Mango,f5bfcb290c6b2664e5f0e5f79e82e5eb
+train\Pongamia Pinnata healthy (P7a)\0007_0278.JPG,0,Pongamia Pinnata,7fb0bfcd13e2ec857a8dfbccecbff92a
+train\Jamun diseased (P5b)\0017_0289.JPG,1,Jamun,fdb36844f0bae5b0c9676cf3a8b9e708
+train\Pongamia Pinnata diseased (P7b)\0019_0060.JPG,1,Pongamia Pinnata,15950b2598185467e09148ada1da360a
+train\Basil healthy (P8)\0008_0085.JPG,0,Basil,37648a3d3b00d9197327af62b04f0f74
+train\Gauva diseased (P3b)\0015_0054.JPG,1,Gauva,671986856b95c1bc72be246e2d631b4d
+train\Arjun healthy (P1b)\0002_0220.JPG,0,Arjun,f861d528911af69f6d5533baa11b18a8
+train\Pomegranate healthy (P9a)\0009_0210.JPG,0,Pomegranate,881316605f752cb52d4330aa4dca6ca2
+train\Chinar diseased (P11b)\0022_0044.JPG,1,Chinar,4be5ec526fe03878af5ae8565e3361f7
+train\Arjun healthy (P1b)\0002_0182.JPG,0,Arjun,4cf3250aa0998834f130b9d2f88797e5
+train\Mango healthy (P0a)\0001_0153.JPG,0,Mango,a1ea321d1a3ba84aa6b7678e6b09af3c
+train\Chinar diseased (P11b)\0022_0048.JPG,1,Chinar,34af57f9d2bbfbce92edccc85e0202d6
+train\Jamun diseased (P5b)\0017_0251.JPG,1,Jamun,7c51c00c0b1ac3fa0561798391ce176d
+train\Chinar healthy (P11a)\0011_0078.JPG,0,Chinar,28dd04b9038b85a28fc341b2f9592b7a
+train\Gauva healthy (P3a)\0004_0166.JPG,0,Gauva,3072a714ace79f7d85eb365a83ff15c8
+train\Arjun diseased (P1a)\0013_0204.JPG,1,Arjun,97ffb3c977be7d3d5820ea38c8616125
+train\Alstonia Scholaris healthy (P2b)\0003_0126.JPG,0,Alstonia Scholaris,0676133368fd96a650203b8e8c46f48a
+train\Mango diseased (P0b)\0012_0241.JPG,1,Mango,b005fa6389a4b2d14bd66cca065faf90
