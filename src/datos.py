@@ -130,3 +130,12 @@ def generar_cache(tam, recortar=False, conjuntos=("train", "val", "test")):
                       for r in tqdm(df["ruta"], desc=f"{nombre} {tam}px")])
         np.save(PROCESSED / f"X_{nombre}_{tam}.npy", X)  # uint8, (N, tam, tam, 3)
         np.save(PROCESSED / f"y_{nombre}.npy", df["etiqueta"].to_numpy())
+
+
+
+# FUNCIÓN QUE USARÁN TODOS LOS MODELOS PARA CARGAR DATOS
+def cargar_conjunto(nombre, tam):
+    """X en float32 [0, 1] con forma (N, tam, tam, 3); y en int con forma (N,)."""
+    X = np.load(PROCESSED / f"X_{nombre}_{tam}.npy")
+    y = np.load(PROCESSED / f"y_{nombre}.npy")
+    return X.astype(np.float32) / 255.0, y
