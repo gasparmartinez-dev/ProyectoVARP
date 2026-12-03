@@ -17,3 +17,18 @@ class MLP(nn.Module):
 
     def forward(self, x):
         return self.red(x)
+
+
+# CNN
+class CNN(nn.Module):
+    def __init__(self, canales=(16, 32, 64), clases=2):
+        super().__init__()
+        capas, c_in = [], 3
+        for c in canales:
+            capas += [nn.Conv2d(c_in, c, kernel_size=3, padding=1), nn.ReLU(), nn.MaxPool2d(2)]
+            c_in = c
+        capas += [nn.AdaptiveAvgPool2d(1), nn.Flatten(), nn.Linear(c_in, clases)]
+        self.red = nn.Sequential(*capas)
+
+    def forward(self, x):
+        return self.red(x)
