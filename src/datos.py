@@ -101,3 +101,32 @@ def comprobar_particion():
         assert not set(conjuntos[a]["hash"]) & set(conjuntos[b]["hash"]), f"Contenido repetido {a}/{b}"
     for n, df in conjuntos.items():
         print(n, len(df), "imágenes, proporción infectada:", round(df["etiqueta"].mean(), 3))
+
+
+# ======= PREPROCESADO CON CACHÉ ===================0
+
+# Se reduce la imagen una sola vez y se guarda el resultado en .npy
+
+import numpy as np
+from tqdm import tqdm
+
+
+def preprocesar(ruta, tam, recortar=False):
+    """Lee, (opcional) recorta al cuadrado central y reduce a tam x tam."""
+    img = leer_rgb(ruta)
+    if recortar:
+        h, w = img.shape[:2]
+        lado = min(h, w)
+        y0, x0 = (h - lado) // 2, (w - lado) // 2
+        img = img[y0:y0 + lado, x0:x0 + lado]
+    return cv2.resize(img, (tam, tam), interpolation=cv2.INTER_AREA)
+
+
+def generar_cache(tam, recortar=False, conjuntos=("train", "val", "test")):
+    PROCESSED.mkdir(parents=True, exist_ok=True)
+    for nombre in conjuntos:
+        df = cargar_particion(nombre)
+        X = np.stack([preprocesar(RAW / r, tam, recortar)
+                      for r in tqdm(df["ruta"], desc=f"{nombre} {tam}px")])
+        np.save(PROCESSED / f"X_{nombre}_{tam}.npy", X)  # uint8, (N, tam, tam, 3)
+        np.save(PROCESSED / f"y_{nombre}.npy", df["etiqueta"].to_numpy())
