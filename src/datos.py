@@ -49,4 +49,55 @@ def anadir_etiquetas(indice):
     return indice
 # Preprocesar
 # Caché
+
+
+
 # Partición de datos
+
+import hashlib
+from itertools import combinations
+from sklearn.model_selection import train_test_split
+
+
+def hash_fichero(ruta):
+    h = hashlib.md5()
+    with open(ruta, "rb") as f:
+        for bloque in iter(lambda: f.read(1 << 20), b""):
+            h.update(bloque)
+    return h.hexdigest()
+
+
+def anadir_hash(indice):
+    indice = indice.copy()
+    indice["hash"] = [hash_fichero(RAW / r) for r in indice["ruta"]]
+    return indice
+
+
+def particionar(indice, prop_val=0.15, prop_test=0.15, semilla=SEMILLA):
+    """Train/val/test estratificado por etiqueta y con semilla fija."""
+    train_val, test = train_test_split(
+        indice, test_size=prop_test, stratify=indice["etiqueta"], random_state=semilla)
+    train, val = train_test_split(
+        train_val, test_size=prop_val / (1 - prop_test),
+        stratify=train_val["etiqueta"], random_state=semilla)
+    return train, val, test
+
+
+def guardar_particion(train, val, test):
+    SPLITS.mkdir(parents=True, exist_ok=True)
+    for nombre, df in [("train", train), ("val", val), ("test", test)]:
+        df[["ruta", "etiqueta", "hash"]].to_csv(SPLITS / f"{nombre}.csv", index=False)
+
+
+def cargar_particion(nombre):
+    return pd.read_csv(SPLITS / f"{nombre}.csv")
+
+
+def comprobar_particion():
+    """Falla si alguna imagen (por ruta o por contenido) está en dos conjuntos."""
+    conjuntos = {n: cargar_particion(n) for n in ("train", "val", "test")}
+    for a, b in combinations(conjuntos, 2):
+        assert not set(conjuntos[a]["ruta"]) & set(conjuntos[b]["ruta"]), f"Rutas repetidas {a}/{b}"
+        assert not set(conjuntos[a]["hash"]) & set(conjuntos[b]["hash"]), f"Contenido repetido {a}/{b}"
+    for n, df in conjuntos.items():
+        print(n, len(df), "imágenes, proporción infectada:", round(df["etiqueta"].mean(), 3))
